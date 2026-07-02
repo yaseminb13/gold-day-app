@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', 'Segoe UI', 'Roboto', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===== react-calendar altın tema ===== */
+.react-calendar {
+  width: 100%;
+  border: none;
+  font-family: inherit;
+  background: transparent;
+}
+
+.react-calendar__month-view__weekdays {
+  text-transform: uppercase;
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: #9c9482;
+}
+
+.react-calendar__month-view__weekdays abbr {
+  text-decoration: none;
+}
+
+.react-calendar__tile {
+  position: relative;
+  padding: 8px 4px;
+  font-size: 0.8rem;
+  color: #2c2a26;
+  border-radius: 10px;
+  background: transparent;
+}
+
+.react-calendar__tile:enabled:hover,
+.react-calendar__tile:enabled:focus {
+  background: #f7ecc9;
+}
+
+.react-calendar__tile--now {
+  background: #fbf3dc;
+  font-weight: 700;
+  color: #8b6508;
+}
+
+/* Altın günü hücresi */
+.react-calendar__tile.gold-day {
+  background: linear-gradient(135deg, #e8c767, #b8860b);
+  color: #fff;
+  font-weight: 800;
+  border-radius: 50%;
+  box-shadow: 0 6px 16px rgba(184, 134, 11, 0.45);
+  animation: gold-pulse 2.4s ease-in-out infinite;
+}
+
+.react-calendar__tile.gold-day:enabled:hover,
+.react-calendar__tile.gold-day:enabled:focus {
+  background: linear-gradient(135deg, #e8c767, #b8860b);
+}
+
+.gold-day-star {
+  position: absolute;
+  top: -7px;
+  right: -4px;
+  font-size: 15px !important;
+  color: #d4a72c;
+}
+
+@keyframes gold-pulse {
+  0%, 100% {
+    box-shadow: 0 6px 16px rgba(184, 134, 11, 0.45);
+  }
+  50% {
+    box-shadow: 0 6px 22px rgba(184, 134, 11, 0.75);
+  }
+}
